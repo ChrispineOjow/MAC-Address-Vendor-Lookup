@@ -6,7 +6,7 @@ with that MAC address when the information is available.
 
 ## Input file
 
-The script expects an Airodump-ng CSV file named `wifi_scan-01.csv` in the
+The script expects an Airodump-ng CSV file  in the
 directory where you run it. The file should contain the access point data
 exported by your scan. Hidden network names are shown as `<Hidden SSID>`.
 
