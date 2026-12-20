@@ -1,14 +1,15 @@
 import csv
 import urllib.request
-import json
+import argparse
+from pathlib import Path
 
 def lookup_vendor(mac):
-    # Clean and extract the OUI (first 3 bytes)
+    # Clean and extract the OUI 
     clean_mac = mac.strip().upper()
     if len(clean_mac) < 8:
         return "Invalid MAC"
     
-    # Check if it's a locally administered / randomized MAC (bit 1 of the first octet is set, e.g., x2, x6, xA, xE)
+    # Check if it's a locally administered / randomized MAC 
     first_byte = int(clean_mac[:2], 16)
     if (first_byte & 2):
         return "Randomized / Local Device MAC"
@@ -66,5 +67,16 @@ def count_col_colons(s):
     return s.count(':')
 
 if __name__ == "__main__":
-    csv_file = "wifi_scan-01.csv"
-    parse_airodump_full(csv_file)
+    parser = argparse.ArgumentParser(
+        description="Parse an airodump-ng CSV export and resolve MAC vendor OUIs."
+    )
+    parser.add_argument(
+        "csv_file",
+        nargs="?",
+        default="wifi_scan-01.csv",
+        help="Path to the Wi-Fi scan CSV file (default: wifi_scan-01.csv)",
+    )
+    args = parser.parse_args()
+
+    target = Path(args.csv_file).expanduser()
+    parse_airodump_full(target)

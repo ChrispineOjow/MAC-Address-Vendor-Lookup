@@ -1,0 +1,6 @@
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+00:14:22:01:23:45, 2026-12-20 17:00:00, 2026-12-20 17:05:00, 6, 54, WPA2, CCMP, PSK, -45, 120, 0, 0.0.0.0, 12, Office_Guest, 
+F8:E4:3B:9A:BC:11, 2026-12-20 17:00:00, 2026-12-20 17:05:00, 11, 130, WPA2, CCMP, PSK, -52, 98, 0, 0.0.0.0, 10, Lab_WiFi_5, 
+3C:5A:B4:44:55:66, 2026-12-20 17:00:00, 2026-12-20 17:05:00, 1, 54, WPA2, CCMP, PSK, -68, 74, 0, 0.0.0.0, 13, Cafe_Hotspot, 
+D8:30:62:77:88:99, 2026-12-20 17:00:00, 2026-12-20 17:05:00, 36, 400, WPA3, CCMP, SAE, -40, 210, 0, 0.0.0.0, 11, Main_Router, 
+B8:27:EB:AA:BB:CC, 2026-12-20 17:00:00, 2026-12-20 17:05:00, 6, 54, OPN, , , -71, 40, 0, 0.0.0.0, 13, Test_AP_Demo,
