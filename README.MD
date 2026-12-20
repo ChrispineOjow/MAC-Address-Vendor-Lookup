@@ -15,7 +15,7 @@ exported by your scan. Hidden network names are shown as `<Hidden SSID>`.
 Use Python 3:
 
 ```bash
-python3 parser.py
+python3 parser.py "filename.csv"
 ```
 
 The script prints the results in the terminal. It needs an internet connection
