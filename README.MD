@@ -26,7 +26,5 @@ the lookup fails, the script displays `Unknown / Not Found in Public Registry`.
 
 ## Notes
 
-- If `wifi_scan-01.csv` is missing, the script prints an error.
-- The CSV's access point section is used; station/client rows are not currently
-  processed.
+
 - Vendor lookup results depend on the public registry and network availability.
